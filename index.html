@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jurnal Pemulihan 7 Hari — Maaf yang Menyembuhkan</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #E94560;
+    --navy: #1A1A2E;
+    --teal: #2A9D8F;
+    --amber: #E9A030;
+    --green: #52D68A;
+    --soft: #F8F4EF;
+    --text: #2C2C2C;
+    --muted: #888;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--soft);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  .page-header {
+    background: var(--navy);
+    padding: 28px 20px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #fff;
+    line-height: 1.3;
+    position: relative;
+    z-index: 1;
+  }
+  .page-header p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.55);
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--teal);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+
+  /* LAYOUT WRAPPER */
+  .app-layout {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 16px;
+  }
+
+  /* DAY CARDS */
+  .day-card {
+    background: #fff;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    border-left: 6px solid var(--accent);
+  }
+  
+  .day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  .day-number {
+    font-weight: 800;
+    font-size: 12px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+
+  .day-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+
+  .quote-box {
+    background: #fdfaf6;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+    border: 1px dashed #e0d8cc;
+  }
+
+  .todo-list {
+    list-style: none;
+  }
+
+  .todo-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 12px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+
+  .todo-item:hover {
+    background: #f0f0f0;
+  }
+
+  .checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    position: relative;
+  }
+
+  .todo-item.checked .checkbox {
+    background: var(--green);
+    border-color: var(--green);
+  }
+
+  .todo-item.checked .checkbox::after {
+    content: '✓';
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+  }
+
+  .todo-item.checked span {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  .todo-text {
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 500;
+  }
+
+  /* COLOR THEMES */
+  .theme-1 { --accent: #E94560; }
+  .theme-2 { --accent: #2A9D8F; }
+  .theme-3 { --accent: #E9A030; }
+  .theme-4 { --accent: #1A1A2E; }
+  .theme-5 { --accent: #8E44AD; }
+  .theme-6 { --accent: #52D68A; }
+  .theme-7 { --accent: #F4A261; }
+
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="badge">E-BOOK COMPANION</div>
+  <h1>Jurnal Pemulihan 7 Hari</h1>
+  <p>Langkah nyata menuju hati yang lebih lapang</p>
+</div>
+
+<div class="app-layout">
+
+  <div class="day-card theme-1">
+    <div class="day-number">Hari 1: Kesadaran Diri</div>
+    <h2 class="day-title">Jujur pada Luka</h2>
+    <div class="quote-box">
+      "Pelukan tanpa penyelesaian akar masalah hanyalah seperti menempelkan plester pada luka yang infeksi."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Tuliskan 1 konflik yang masih mengganjal di hati.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Identifikasi apakah ini soal harga diri atau kepercayaan yang patah.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-2">
+    <div class="day-number">Hari 2: Neurosains</div>
+    <h2 class="day-title">Mengenali Satpam Diri</h2>
+    <div class="quote-box">
+      "Otakmu sedang berusaha melindungimu, mari kita ajak dia bekerja sama."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Amati tanda fisik (jantung berdebar/napas pendek) saat teringat konflik.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Lakukan latihan teknik napas 4-7-8 untuk menenangkan Amygdala.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-3">
+    <div class="day-number">Hari 3: Kontrol Diri</div>
+    <h2 class="day-title">Mendinginkan Mesin</h2>
+    <div class="quote-box">
+      "Memaksakan logika saat emosi meluap hanya akan menghasilkan ucapan yang nantinya kamu sesali."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Jika ada gesekan hari ini, jangan langsung membalas chat/ucapan.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Ambil jeda 10 menit sebelum memberikan respons apapun.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-4">
+    <div class="day-number">Hari 4: Komunikasi</div>
+    <h2 class="day-title">Belajar Bahasa Baru</h2>
+    <div class="quote-box">
+      "Tidak ada orang yang bisa mendebat perasaan jujur yang muncul dari kedalaman hatimu."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Ganti kalimat "Kamu membuatku..." menjadi "Aku merasa...".</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Latih 1 kalimat I-Statement di depan cermin sebelum bicara pada orangnya.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-5">
+    <div class="day-number">Hari 5: Ketulusan</div>
+    <h2 class="day-title">Menghapus Kata "Tapi"</h2>
+    <div class="quote-box">
+      "Kata 'tapi' membatalkan semua yang ada sebelumnya. Berhentilah membela diri agar dia merasa didengar."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Latih permintaan maaf tanpa memberikan alasan pembelaan.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Ucapkan "Maaf ya" dan berhenti di sana tanpa embel-embel.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-6">
+    <div class="day-number">Hari 6: Batasan Sehat</div>
+    <h2 class="day-title">Menyusun Pagar Baru</h2>
+    <div class="quote-box">
+      "Memaafkan adalah urusan melepaskan dendam, sementara mengingat adalah cara logikamu menjaga keamanan."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Tentukan satu batasan (boundary) yang membuatmu merasa aman.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Sampaikan batasan tersebut dengan tegas namun tetap lembut.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card theme-7">
+    <div class="day-number">Hari 7: Keberlanjutan</div>
+    <h2 class="day-title">Kesepakatan Masa Depan</h2>
+    <div class="quote-box">
+      "Baikan tanpa rencana perubahan itu ibarat menambal ban bocor tanpa mencabut pakunya."
+    </div>
+    <div class="todo-list">
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Ajak bicara untuk membuat satu aturan baru (protokol) antar kalian.</span>
+      </div>
+      <div class="todo-item" onclick="this.classList.toggle('checked')">
+        <div class="checkbox"></div>
+        <span class="todo-text">Tanyakan: "Apa yang bisa kita ubah agar luka ini tak terulang?"</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
